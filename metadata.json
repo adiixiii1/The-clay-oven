@@ -1,0 +1,8 @@
+{
+  "name": "Remix: The Clay Oven",
+  "description": "Authentic North Indian \u0026 Pan-Asian cuisine in New Delhi. Reserve tables, browse the menu, and order online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
